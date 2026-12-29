@@ -1,0 +1,19 @@
+[package]
+name = "aero_render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aero_geom.workspace = true
+aero_cfd.workspace = true
+glam = { workspace = true, features = ["bytemuck"] }
+bytemuck.workspace = true
+anyhow.workspace = true
+log.workspace = true
+wgpu.workspace = true
+image.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+half = { version = "2", features = ["bytemuck"] }
